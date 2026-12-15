@@ -96,9 +96,7 @@ bash scripts/run_main.sh --dry_run
 bash scripts/run_main.sh --phase all
 ```
 
-Полное обучение пока не выполнено: `configs/best.json` содержит `status: pending`,
-а `results/runs.csv` — только заголовок. Проверки и оценка готового чекпоинта находятся
-отдельно в `results/checks/`. Условия завершения перечислены в инструкции.
+Результат обучения: https://drive.google.com/drive/folders/1zDuLZgOM-DyfOeuwm8W_buwqiCDzZz0q?usp=sharing
 
 ## Данные
 
